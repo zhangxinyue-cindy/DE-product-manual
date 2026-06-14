@@ -1,0 +1,114 @@
+═══════════════════════════════════════════════════════════════
+  Dino English 产品手册 · GitHub 长期部署指南
+═══════════════════════════════════════════════════════════════
+
+你会得到两个永久链接：
+  · 产品手册（GitHub Pages）
+  · 建议 API + 管理后台数据（Render 免费后端，代码仍在 GitHub）
+
+───────────────────────────────────────────────────────────────
+第 1 步：注册 GitHub 账号
+───────────────────────────────────────────────────────────────
+打开 https://github.com/signup 注册（免费）。
+
+───────────────────────────────────────────────────────────────
+第 2 步：创建仓库
+───────────────────────────────────────────────────────────────
+1. 登录后点右上角 + → New repository
+2. Repository name 填：dino-english-manual（可自定，记住名字）
+3. 选 Public
+4. 不要勾选 Add README
+5. 点 Create repository
+
+───────────────────────────────────────────────────────────────
+第 3 步：上传本文件夹所有内容到 GitHub
+───────────────────────────────────────────────────────────────
+方式 A — 网页上传（最简单）：
+1. 在刚创建的仓库页面点 Add file → Upload files
+2. 把 github-deploy 文件夹里的【所有文件和文件夹】拖进去
+   （含 index.html、admin.html、backend、.github 等）
+3. 点 Commit changes
+
+方式 B — 终端上传（熟悉命令行可用）：
+  cd "本文件夹路径"
+  git init
+  git add .
+  git commit -m "Dino English 产品手册上线"
+  git branch -M main
+  git remote add origin https://github.com/你的用户名/dino-english-manual.git
+  git push -u origin main
+
+───────────────────────────────────────────────────────────────
+第 4 步：开启 GitHub Pages（产品手册永久链接）
+───────────────────────────────────────────────────────────────
+1. 仓库 → Settings → 左侧 Pages
+2. Source 选 Deploy from a branch
+3. Branch 选 main，文件夹选 / (root)，Save
+4. 等 1～3 分钟，页面会显示：
+   Your site is live at https://你的用户名.github.io/dino-english-manual/
+
+这就是【长期有效】的产品手册地址，可随时分享。
+
+───────────────────────────────────────────────────────────────
+第 5 步：部署后端 API（建议提交 + 管理后台）
+───────────────────────────────────────────────────────────────
+GitHub Pages 只能放静态页面，建议功能需要免费后端 Render：
+
+1. 打开 https://render.com 注册（可用 GitHub 账号登录）
+2. Dashboard → New + → Web Service
+3. Connect 你的 GitHub 账号，选择 dino-english-manual 仓库
+4. 设置：
+   · Name：dino-manual-api（随意）
+   · Root Directory：backend
+   · Runtime：Node
+   · Build Command：npm install
+   · Start Command：npm start
+   · Instance Type：Free
+5. Environment Variables 添加：
+   · ADMIN_PASSWORD = 你想用的管理密码（默认 dino-admin-2026）
+6. 点 Create Web Service，等待 Deploy 完成（约 3～5 分钟）
+7. 复制页面顶部的 URL，例如：
+   https://dino-manual-api.onrender.com
+
+───────────────────────────────────────────────────────────────
+第 6 步：把后端地址写入 config.js
+───────────────────────────────────────────────────────────────
+1. 在 GitHub 仓库里打开 config.js → 铅笔图标编辑
+2. 把 apiBase 改成你的 Render 地址（不要末尾斜杠）：
+
+   window.DINO_CONFIG = {
+     apiBase: 'https://dino-manual-api.onrender.com'
+   };
+
+3. Commit changes
+4. 等 GitHub Pages 自动更新（约 1 分钟）
+
+───────────────────────────────────────────────────────────────
+第 7 步：验证
+───────────────────────────────────────────────────────────────
+产品手册：
+  https://你的用户名.github.io/dino-english-manual/
+
+管理后台：
+  https://你的用户名.github.io/dino-english-manual/admin.html
+  密码 = 第 5 步设置的 ADMIN_PASSWORD
+
+右下角「Hi~我有建议」提交一条测试，刷新管理后台应能看到。
+
+───────────────────────────────────────────────────────────────
+以后如何更新内容？
+───────────────────────────────────────────────────────────────
+在本地项目目录运行：
+  cd dino-english-manual
+  npm run github:deploy
+
+然后重新上传 / git push github-deploy 里的文件到 GitHub 即可。
+（config.js 里的 apiBase 不要删改）
+
+───────────────────────────────────────────────────────────────
+说明
+───────────────────────────────────────────────────────────────
+· Render 免费版 15 分钟无访问会休眠，首次打开可能慢 30 秒
+· 管理密码请妥善保管，不要公开分享
+· 所有建议数据保存在 Render 服务器；如需备份可定期在管理后台查看
+
