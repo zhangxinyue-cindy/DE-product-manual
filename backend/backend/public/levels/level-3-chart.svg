@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 264" width="880" height="264" role="img" aria-label="Level 3 课型图">
+  <rect width="880" height="264" fill="#faf8f5"/>
+  <rect x="0.5" y="0.5" width="879" height="263" rx="14" fill="none" stroke="rgba(120,100,80,0.12)"/>
+  <text x="40" y="38" font-family="Lora, Georgia, Songti SC, serif" font-size="20" font-weight="600" fill="#1c1917">Level 3</text>
+  <text x="40" y="62" font-family="Inter, ui-sans-serif, PingFang SC, Microsoft YaHei, sans-serif" font-size="13" fill="#6b635c">表达升级：词句听说成为主轴</text>
+  <text x="840" y="38" text-anchor="end" font-family="Inter, ui-sans-serif, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#c96442">4 课型</text>
+  
+    <g transform="translate(32, 108)">
+      <rect width="400" height="56" rx="10" fill="#f7f2ea" stroke="rgba(120,100,80,0.12)" stroke-width="1"/>
+      <text x="200" y="29" text-anchor="middle" dominant-baseline="middle"
+        font-family="Inter, ui-sans-serif, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="14" font-weight="500" fill="#1c1917">词句听说课</text>
+    </g><path d="M 436 136 h 8 l 4 0 l -4 4 l -4 -4 l 4 0" fill="none" stroke="#9a928a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(448, 108)">
+      <rect width="400" height="56" rx="10" fill="#f7f2ea" stroke="rgba(120,100,80,0.12)" stroke-width="1"/>
+      <text x="200" y="29" text-anchor="middle" dominant-baseline="middle"
+        font-family="Inter, ui-sans-serif, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="13" font-weight="500" fill="#1c1917">阅读基础课（phonics+HFW)</text>
+    </g><path d="M 648 166 v 4 m -3 0 l 3 4 l 3 -4" fill="none" stroke="#9a928a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(32, 176)">
+      <rect width="400" height="56" rx="10" fill="#f7f2ea" stroke="rgba(120,100,80,0.12)" stroke-width="1"/>
+      <text x="200" y="29" text-anchor="middle" dominant-baseline="middle"
+        font-family="Inter, ui-sans-serif, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="14" font-weight="500" fill="#1c1917">语法课</text>
+    </g><path d="M 436 204 h 8 l 4 0 l -4 4 l -4 -4 l 4 0" fill="none" stroke="#9a928a" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(448, 176)">
+      <rect width="400" height="56" rx="10" fill="#f7f2ea" stroke="rgba(120,100,80,0.12)" stroke-width="1"/>
+      <text x="200" y="29" text-anchor="middle" dominant-baseline="middle"
+        font-family="Inter, ui-sans-serif, PingFang SC, Microsoft YaHei, sans-serif"
+        font-size="14" font-weight="500" fill="#1c1917">复习课</text>
+    </g>
+</svg>

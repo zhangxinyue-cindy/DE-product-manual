@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dino English产品手册</title>
+  <link rel="icon" href="/dino-logo.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600&display=swap" rel="stylesheet">
+  <link href="/hourglass.css" rel="stylesheet">
+</head>
+<body>
+<div class="app">
+  <!-- 主体：全宽内容区 -->
+  <div class="app-main">
+    <aside class="app-sidebar" id="docToc" hidden aria-hidden="true">
+      <nav class="toc-nav" id="tocNav" aria-label="手册目录"></nav>
+    </aside>
+
+    <main class="app-content">
+      <div id="view-home" class="page-view is-active">
+        <section class="home-hero" aria-label="产品手册首屏">
+          <div class="home-hero-bg" aria-hidden="true">
+            <span class="home-hero-orb home-hero-orb-a"></span>
+            <span class="home-hero-orb home-hero-orb-b"></span>
+            <span class="home-hero-grid"></span>
+          </div>
+          <div class="header-search-wrap home-hero-search">
+            <label class="search-label" for="docSearch">🔍我要查找</label>
+            <div class="search-box">
+              <input type="search" id="docSearch" class="search-input doc-search-input" placeholder="输入关键词…" autocomplete="off">
+              <div class="search-results" hidden></div>
+            </div>
+          </div>
+          <div class="home-hero-inner">
+            <div class="home-hero-main">
+              <div class="home-hero-copy">
+                <span class="home-hero-kicker">Product Manual</span>
+                <h1 class="home-hero-title">
+                  <span class="home-hero-title-text">Dino English产品手册</span>
+                </h1>
+                <p class="home-hero-desc">每个孩子的专属 AI 英语老师——从产品定位到课程体系，<br>快速掌握核心信息。</p>
+              </div>
+              <div class="home-hero-visual-side">
+                <div class="home-hero-ip-cluster">
+                  <img src="/home/dino-ip.png" alt="" class="home-hero-ip" width="380" height="520" loading="eager">
+                  <a href="#" class="home-hero-brand home-hero-brand--badge" id="brandHome" aria-label="返回首页">
+                    <img src="/dino-logo.png" alt="" class="home-hero-logo-badge" width="64" height="64">
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="home-hero-footer">
+              <nav class="home-l1-nav home-hero-nav" id="homeL1Nav" aria-label="一级目录"></nav>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-catalog" id="homeCatalog">
+          <div id="cardGrid" class="catalog-map"></div>
+        </section>
+      </div>
+
+      <div id="view-detail" class="page-view">
+        <div class="detail-layout">
+          <aside class="detail-sidebar" aria-label="目录导航">
+            <button type="button" class="detail-back btn-spring" id="detailBack">← 全部模块</button>
+            <nav class="detail-l1-nav" id="detailL1Nav" aria-label="一级目录"></nav>
+            <nav class="detail-nav detail-l2-nav" id="detailNav" aria-label="二级目录" hidden></nav>
+            <div class="header-search-wrap detail-search-wrap">
+              <div class="search-box">
+                <input type="search" class="search-input doc-search-input" placeholder="输入关键词…" autocomplete="off" aria-label="搜索手册内容">
+                <div class="search-results" hidden></div>
+              </div>
+            </div>
+          </aside>
+          <div id="detailBody" class="detail-body"></div>
+        </div>
+      </div>
+
+      <div id="content-store" class="content-store" hidden>
+      <div class="core-content">
+<section class="doc-section is-important" id="positioning">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag-row"><span class="section-tag">03 · Core</span><span class="important-badge">重要‼️</span></div>
+      <h2 class="section-title">一、产品核心定位</h2>
+    </div>
+    <div class="highlight-box hero-card">
+      <div class="hero-badge">核心定位</div>
+      <p class="lead">Dino English是一款全球孩子的AI 语言学习伴侣——让每个孩子拥有一位随时陪伴、因材施教的专属且有温度的英语老师。</p>
+      <p class="position-supplement">它不只是一套固定课程，而是会随孩子持续学习而不断「读懂孩子」的智能系统：从兴趣偏好、开口习惯到薄弱点与进步节奏，AI 持续感知、动态调整，让每一次学习都更贴合孩子自身情况，真正实现「因材施教、因人施教」。</p>
+    </div>
+    <div class="l1-body"><article class="l2-block module-card content-card card-position" id="positioning-1-1"><h3 class="l2-title">1.1 产品定位</h3><div class="card-inner"><div class="position-hero"><div class="position-hero-item"><span class="position-hero-label">产品名</span><p class="position-hero-name">Dino English</p></div><div class="position-hero-item"><span class="position-hero-label">Slogan</span><p class="position-hero-slogan">Dino English · 每个孩子的专属AI英语老师</p></div></div><div class="table-scroll"><table class="kv"><tbody><tr><td><strong>目标用户</strong></td><td><div class="mini-grid"><div class="mini-mod"><div class="mini-mod-icon">👶</div><div class="mini-mod-content"><div class="mini-mod-title">核心人群</div><p>4–13 岁海外儿童及青少年，有英语学习需求的家庭</p></div></div><div class="mini-mod"><div class="mini-mod-icon">🎯</div><div class="mini-mod-content"><div class="mini-mod-title">重点细分</div><p>缺乏英语交流环境、希望获得接近母语级学习体验的家庭</p></div></div></div></td></tr><tr><td><strong>核心定位</strong></td><td><div class="position-statement"><p class="position-lead">Dino English是一款全球孩子的AI 语言学习伴侣——让每个孩子拥有一位随时陪伴、因材施教的专属且有温度的英语老师。</p><p class="position-supplement">它不只是一套固定课程，而是会随孩子持续学习而不断「读懂孩子」的智能系统：从兴趣偏好、开口习惯到薄弱点与进步节奏，AI 持续感知、动态调整，让每一次学习都更贴合孩子自身情况，真正实现「因材施教、因人施教」。</p></div></td></tr><tr><td><strong>核心卖点</strong></td><td><div class="mini-grid"><div class="mini-mod"><div class="mini-mod-icon">🤖</div><div class="mini-mod-content"><div class="mini-mod-title">AI 定制 | 越学越懂孩子，越学越贴合自己</div><ul class="mini-list"><li>自适应课程： 根据孩子的年龄、水平、兴趣与薄弱点，动态调整学习内容、难度与节奏，让课程路径「只属于这一个孩子」</li><li>自适应反馈： 实时识别发音、表达与理解情况，给出即时、可执行的反馈，而不是千篇一律的评语</li></ul><p>学得越久，系统对孩子的学习习惯、性格特点、进步规律理解越深，推荐与引导越精准，学习路径随成长持续优化</p></div></div><div class="mini-mod"><div class="mini-mod-icon">🎤</div><div class="mini-mod-content"><div class="mini-mod-title">0压开口</div><p>AI 老师全程引导讲解 + 游戏化驱动，低压力、高频开口，形成「每课都爱说、每课都有反馈」的闭环</p></div></div><div class="mini-mod"><div class="mini-mod-icon">📚</div><div class="mini-mod-content"><div class="mini-mod-title">科学课程体系</div><p>课程体系历经 12年打磨，服务全球 80万+家庭，完全对标欧洲语言共同参考框架（CEFR），为每个孩子提供量身定制的母语级英语学习体验。对标真人教学，价格仅约真人外教1/10。</p></div></div></div></td></tr><tr><td><strong>用户视角</strong></td><td><div class="mini-grid"><div class="mini-mod"><div class="mini-mod-icon">👦</div><div class="mini-mod-content"><div class="mini-mod-title">全球孩子得到的</div><p>一个有 Dino 陪伴、有专属AI老师互动、有学习奖励、有装扮和宠物成长的英语世界。</p><p>孩子喜欢来，愿意持续学，愿意开口说英文，不断成长。</p></div></div><div class="mini-mod"><div class="mini-mod-icon">👩</div><div class="mini-mod-content"><div class="mini-mod-title">全球家长看到的</div><p>一个更省钱、更随时、更系统、还能看到孩子进步的英语学习方案。</p><p>家长可以信任、内容足够专业、并且持续为孩子提供学习方案与计划。</p></div></div></div></td></tr><tr><td><strong>目标市场</strong></td><td>沙特/韩国/东南亚等（T0、T3国家)、待拓展区域</td></tr></tbody></table></div></div></article>
+<article class="l2-block module-card content-card card-pain" id="positioning-1-2"><h3 class="l2-title">1.2 用户痛点解决</h3><div class="card-inner"><div class="table-scroll"><table class="kv"><thead><tr><th><strong>家长的担心/用户痛点</strong></th><th><strong>我们的解法</strong></th></tr></thead><tbody><tr><td>❓外教资源稀缺、价格高昂</td><td>AI老师7×24随时上课，费用仅为真人外教的1/10</td></tr><tr><td>❓AI课程性价比感知弱</td><td>12年教研体系沉淀严谨课程大纲，对标top真人北美外教教学法 <br>多模态学习资源，AI外教，动画视频，品质媲美真人课</td></tr><tr><td>❓找不到适合孩子母语的课程</td><td>多语言大模型，适配中/韩/阿/英等多国用户习惯</td></tr><tr><td>❓学习路径不清晰、效果难量化</td><td>明确的CEFR等级晋升路径，各级别能力达成和教学目标明确<br>每课自动学习报告，针对性差异化点评和建议</td></tr><tr><td>❓孩子兴趣流失、坚持难</td><td>3种AI教师性格 + 故事剧情驱动 + 游戏化激励 + 定制化成长陪伴IP</td></tr></tbody></table></div></div></article>
+<article class="l2-block module-card content-card card-diff" id="positioning-1-3"><h3 class="l2-title">1.3 差异化优势</h3><div class="card-inner"><div class="mini-grid"><div class="mini-mod"><div class="mini-mod-icon">📖</div><div class="mini-mod-content"><div class="mini-mod-title">教研优势</div><ul class="mini-list"><li>12年全球80万家庭验证的成熟教研体系，完全符合CEFR标准。课程内容与真人教师授课对齐，教学质量经过长期市场验证，不是[实验性产品]，而是多年打磨沉淀后[给全球孩子的精心之作]。</li></ul></div></div><div class="mini-mod"><div class="mini-mod-icon">⚡</div><div class="mini-mod-content"><div class="mini-mod-title">技术优势</div><ul class="mini-list"><li>行业独有的多语言大模型，支持中文、英文、韩语、阿拉伯语等多语言交互，能够精准适配不同国家用户的学习习惯和母语干扰点。*（例如：针对韩国学员特别优化 p/f 发音、句尾辅音省略等问题；针对中国学员强化 th音、r/l 混淆等难点。）*</li></ul></div></div><div class="mini-mod"><div class="mini-mod-icon">👨‍🏫</div><div class="mini-mod-content"><div class="mini-mod-title">AI师资：教学原理</div><ul class="mini-list"><li>AI老师不是简单地[念课本]，而是内置了14+种专业教学方法：</li><li>TPR（全身反应教学法）</li><li>游戏化教学</li><li>任务型教学（Task-Based Learning）</li><li>情景对话教学</li><li>分级渐进教学</li><li>AI老师能够实时识别孩子的情绪状态、及时纠正发音、调整课堂节奏，模拟12年经验真人外教的教学决策能力。</li></ul></div></div><div class="mini-mod"><div class="mini-mod-icon">🗺️</div><div class="mini-mod-content"><div class="mini-mod-title">课程设计：Task-Based结构</div><ul class="mini-list"><li>L1~L6级别循序渐进，从无基础/基础薄弱到自信开口说英语、用英语，每个阶段科学设置能力达成与学习目标。</li><li>每节课都以[完成真实任务]为目标，不是死记硬背，而是让孩子在真实语言情境中开口说话、真正运用英语。</li></ul><div class="table-scroll table-in-mod"><table class="data"><thead><tr><th>级别</th><th>CEFR对标</th><th>适合年龄</th><th>每课时长</th><th>核心目标</th></tr></thead><tbody><tr><td>Level 1</td><td>Pre-A1</td><td>4-6岁</td><td>8-10分钟</td><td>英语启蒙，认识字母、颜色、数字等基础词汇</td></tr><tr><td>Level 2</td><td>A1</td><td>5-7岁</td><td>10-15分钟</td><td>掌握日常高频词，能说简单句子</td></tr><tr><td>Level 3</td><td>A1+</td><td>7-9岁</td><td>15-20分钟</td><td>能读简单绘本，用英语描述图片和故事</td></tr><tr><td>Level 4</td><td>A2</td><td>9-10岁</td><td>15-20分钟</td><td>能进行日常对话，读写简短短文</td></tr><tr><td>Level 5</td><td>A2+</td><td>11-12岁</td><td>20分钟左右</td><td>能独立表达观点，适配国际学校入学要求</td></tr><tr><td>Level 6</td><td>B1</td><td>12-13岁</td><td>20分钟左右</td><td>能流利读写，适配雅思/托福初级备考需求</td></tr></tbody></table></div></div></div></div>
+<div class="compare-section"><div class="compare-section-title">差异化举例，为什么选我们？</div><div class="table-scroll"><table class="kv table-compare"><tbody><tr><td>🆚 真人外教1v1</td><td>我们价格仅1/10，随时可上课，无需预约；AI老师有连续准确的记忆和一致性，越学越适配孩子</td></tr><tr><td>🆚 录播课 app</td><td>我们不是看视频点选交互，而是实时对话，孩子说，老师实时回应，有针对性的纠音和鼓励</td></tr><tr><td>🆚 AI对话app</td><td>我们有强大的课程体系支撑孩子学会，学好。有CEFR对标的864节体系化、结构化课程+定级测评+学习报告，是「课」是「严谨的体系化学习」，不是「单纯的聊天工具」</td></tr></tbody></table></div></div></div></article></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+<section class="doc-section is-important" id="features">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag-row"><span class="section-tag">04 · Features</span><span class="important-badge">重要‼️</span></div>
+      <h2 class="section-title">二、产品核心功能&amp;亮点</h2>
+    </div>
+    <div class="l1-body"><article class="l2-block module-card content-card card-features" id="features-2-1"><h3 class="l2-title">2.1 核心功能模块</h3><div class="card-inner"><ul class="bullet-list"><li>🏫 Class 核心课程：AI 数字人外教 1 对 1 实时互动课，对标 CEFR/GSE 的 6 级 864 节体系化课程，每节课孩子都开口</li><li>🦖 Dino 陪伴：AI 伙伴 24 小时可互动，记得孩子学过什么、喜欢什么，聊天 + 学习推荐双功能</li><li>🎮 Explore 互动练习区：分级单词练习、听力磨耳朵 Radio、分级故事绘本</li><li>📊 Report 学习报告：AI 自动生成课后报告 + 家长周报/月报/年报，学习进度、知识点掌握、薄弱项建议看得见</li><li>🏆 游戏化激励：金币、成就勋章、每日连胜、排行榜 + 趣味小游戏，孩子自己想学不用催</li><li>🎯 智能定级与学习计划：入学精准定级，学习路径随进度动态调整，因材施教</li></ul></div></article>
+<article class="l2-block module-card content-card card-guarantee" id="features-2-2"><h3 class="l2-title">2.2 效果保障</h3><div class="card-inner"><ul class="bullet-list"><li>能力提升指标：平均1个level提升1个CEFR等级，听说能力提升比传统课程快2倍</li><li>学习效果追踪：课后AI报告，实时追踪优势和薄弱点；针对性给出建议。</li><li>服务保障：本地化的客服团队随时答疑解惑</li></ul></div></article>
+<article class="l2-block module-card content-card" id="features-2-3"><h3 class="l2-title">2.3 亮点提取</h3><div class="card-inner"><details class="drawer"><summary>1️⃣ 定制化的AI老师</summary><div class="drawer-body"><p><strong>三种AI教师性格，孩子自主选择；0压力学习体验；AI老师记得每一位孩子</strong></p>
+<div class="table-scroll table-with-intro"><div class="table-intro"><div class="table-intro-item"><p>三种不同风格的AI教师角色，让不同性格的孩子都能找到喜欢的老师。</p></div></div><table class="data"><thead><tr><th>教师类型</th><th></th><th>性格特点</th><th>适合的孩子</th></tr></thead><tbody><tr><td>活力型 Max</td><td><img class="cell-img" src="https://internal-api-drive-stream-jp.larksuite.com/space/api/box/stream/download/authcode/?code=ZjgwZDFjOTFjMjg1MGI4MDVkMmM2MzcxZGRjMjEzODVfYjY5NDMyYWYyMmY2NmQwYWE2MTUyM2JiMDU4ZGM5ZGJfSUQ6NzY1MDA2MjcyNDQ1NzgxMTQ4Ml8xNzgxMjQ0ODg1OjE3ODEzMzEyODVfVjM" alt="" loading="lazy" onerror="this.style.display='none'"></td><td>超级有活力、爱互动、像大朋友</td><td>外向、好动的孩子</td></tr><tr><td>温柔型 Kim</td><td><img class="cell-img" src="https://internal-api-drive-stream-jp.larksuite.com/space/api/box/stream/download/authcode/?code=YTc1NDNiNjcyMmZmNWZiZGUwNzI0NTM2YzdhOTI3MmVfOGIwYTgxYjc4YWE5NzNhNzA3YmIwOGNiZmRiNDk4MmVfSUQ6NzY1MDA2MjcyNDU1NDI4MDQ3MV8xNzgxMjQ0ODg1OjE3ODEzMzEyODVfVjM" alt="" loading="lazy" onerror="this.style.display='none'"></td><td>耐心、温和、鼓励为主</td><td>内向、敏感的孩子<br></td></tr><tr><td>趣味型 Leo</td><td><img class="cell-img" src="https://internal-api-drive-stream-jp.larksuite.com/space/api/box/stream/download/authcode/?code=ZDRlOGVkZjU2Mjg2MWIzZmYyMGM1YjdmYmQxMGU4ZWZfZGRlNGI3ZGNlMjkyMmMzY2ZlMzcyNTQwZGY1Y2JlNWNfSUQ6NzY1MDA2MjcyNDE4NTM0NTU1OV8xNzgxMjQ0ODg1OjE3ODEzMzEyODVfVjM" alt="" loading="lazy" onerror="this.style.display='none'"></td><td>幽默、爱讲故事、善用游戏<br></td><td>爱玩游戏的孩子</td></tr></tbody></table></div>
+<div class="table-scroll table-with-intro"><div class="table-intro"><div class="table-intro-item"><p>孩子和AI老师进行真实的1对1对话，随时可以打断、重复、提问，没有上真人课的紧张感。</p><ul class="mini-list"><li>语速、词汇自动适配孩子当前水平</li><li>孩子说错了，AI会温柔纠正，不让孩子觉得丢脸</li><li>支持孩子随时打断，自然对话，就像和朋友聊天</li></ul></div><div class="table-intro-item"><p>每节课不是从头开始，我们的AI老师，记得上节课发生的每一件事。</p></div></div><table class="kv kv-scenario"><thead><tr><th>用户的真实场景</th><th>对应的我们的解法</th></tr></thead><tbody><tr><td><strong>❝ 学了又忘，白学了怎么办？ ❞</strong></td><td><strong>没有人需要提醒AI。它自己记得。</strong><br>Mia上节课学了horse这个词，测下来只答对了38%。她自己没意识到，妈妈也没注意到。但AI记住了。下节课一开始，AI老师没有直接进入新内容——而是先把horse重新带着Mia认了一遍，换了一张新图片，用新的方式让她再说一次，确认她真的记住了，才继续往前走。</td></tr><tr><td><strong>❝ 孩子发音总是不准，但我不知道哪里出了问题 ❞</strong></td><td><strong>孩子不觉得自己在被纠正，但他的发音在一点点变好。</strong><br>Leo每次说以/s/开头的单词，发音都有点跑偏。这不是他粗心，是这个音对他来说确实难。AI捕捉到了这个规律。下节课词汇游戏开始之前，AI老师专门插入了一个30秒的发音练习，只练/s/这一个音——不是批评Leo发音不好，而是用游戏的方式悄悄帮他把这个音练准。</td></tr><tr><td><strong>❝ 有个句型孩子一直说不对，讲了好几遍还是错 ❞</strong></td><td><strong>不是重复同样的方式再说一遍，而是换一种孩子能接受的方式重新教。</strong><br>&quot;It&#x27;s a horse&quot; 这个句型，Leo试了三次都没说完整。AI记下来了。下节课教新句型的时候，AI老师专门多走了一轮——把句子切成两块：&quot;先说&#x27;It&#x27;s a&#x27;，再说&#x27;horse&#x27;&quot;，像搭积木一样，一块一块帮Leo拼出来。</td></tr><tr><td><strong>❝ 我家孩子比较内向，一被催就更不敢开口了 ❞</strong></td><td><strong>孩子感受到的是：这个老师不着急，他等我。慢慢地，他开始愿意开口了。</strong><br>Sam每次AI老师问问题，都要想很久才敢回答。上节课AI发现了——Sam的平均反应时间超过了5秒。下节课，AI老师悄悄做了一个调整：等待时间从3秒延长到了6秒。Sam开口前，AI不催、不跳过，就是静静等着他。每次Sam答对了，AI会多说一句：&quot;I knew you could do it, Sam!&quot;</td></tr><tr><td><strong>❝ 孩子今天表现很好，但感觉老师没什么反应 ❞</strong></td><td><strong>被记住的感觉，会让孩子更想来上下一节课。</strong><br>Zoe连续两节课所有测试都超过了85分。下节课一开始，AI老师就说：Zoe！上节课你表现得太棒了！我都惊到了！今天我们继续！课程内容没有变——Zoe不需要改变，她已经在正确的轨道上了。但她听到了自己的名字，听到了AI老师真的记得她上节课做了什么。</td></tr></tbody></table></div></div></details>
+<details class="drawer"><summary>2️⃣ 多模态丰富的课中互动体验</summary><div class="drawer-body"><p><strong>动画视频 + 语言学习节奏 + AI测评</strong></p>
+<p>每节课包含：动画剧情视频，每单元都有连贯故事剧情，课中练习包含多种趣味交互模式，孩子像追剧一样学英语。</p>
+<div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充：课中图展示</div></div></div></details>
+<details class="drawer"><summary><strong>3️⃣ 多年沉淀、全球验证的课程大纲</strong></summary><div class="drawer-body"><p><strong>12年沉淀的知识图谱，对标真人外教水准</strong></p>
+<p>我们的MC知识图谱（Language Map）历经12年迭代，涵盖：</p>
+<ul class="bullet-list"><li>每个级别的精准词汇表（L1–L6 共6份 Language Map）</li><li>每个语法点的出现时机与教学顺序</li><li>每个发音难点的针对性练习设计</li><li>每个单元的话题选择与任务目标</li></ul>
+<p>这套知识图谱直接对齐真人外教的授课内容，确保AI老师教出来的东西和优秀人类老师教的一样有效。</p></div></details>
+<details class="drawer"><summary><strong>4️⃣ 完整世界观中的专属IP陪伴&amp;成长激励体系</strong><span class="pending-at">@李双Zoe</span><span class="pending-at">@田园</span></summary><div class="drawer-body"><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充：文字描述与图片展示</div></div></div></details></div></article></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+<section class="doc-section is-important" id="curriculum">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag-row"><span class="section-tag">05 · Curriculum</span><span class="important-badge">重要‼️</span></div>
+      <h2 class="section-title">三、课程体系详解</h2>
+    </div>
+    <div class="l1-body"><article class="l2-block module-card content-card" id="curriculum-3-1"><h3 class="l2-title">3.1 课程整体定位</h3><div class="card-inner"><p class="curriculum-lead">对标CEFR（欧洲共同语言参考框架），覆盖Pre A1-B1全等级，匹配4-13岁全年龄段英语学习需求，难度循序渐进，能力分级递进。</p><div class="curriculum-visual-showcase" aria-label="产品界面示意"><figure class="curriculum-visual-item"><span class="curriculum-visual-index" aria-hidden="true">01</span><div class="curriculum-visual-media"><img src="/curriculum/teacher-select.png" alt="选老师界面示意" loading="lazy"></div><figcaption>专属老师选择</figcaption></figure><figure class="curriculum-visual-item"><span class="curriculum-visual-index" aria-hidden="true">02</span><div class="curriculum-visual-media"><img src="/curriculum/course-scene.png" alt="AI 互动课堂场景示意" loading="lazy"></div><figcaption>AI 互动课堂</figcaption></figure></div></div></article>
+<article class="l2-block module-card content-card" id="curriculum-3-2"><h3 class="l2-title"><span class="pending-tag pending-tag-inline">待补充</span> 3.2  体验课设置🌟@孔丽莉</h3><div class="card-inner"><p>体验课暂设每个级别各1节（共计6节），独立于正式课大纲之外，不占用144*6课时。</p>
+<p>体验课不只是[演示课]，它同时承担定级测试的功能：</p>
+<ul class="bullet-list"><li>AI在互动中自动评估孩子当前英语水平</li><li>课后生成个性化学习报告（雷达图 + 学习建议 + 推荐级别）</li><li>报告分为客观数据（发音分、词汇掌握率、反应速度）和主观建议（适合级别、学习方向）</li><li>报告底部直接引导付费报名正式课，转化路径顺畅自然</li></ul>
+<div class="table-scroll"><table class="data"><thead><tr><th>级别</th><th>CEFR对标</th><th>目标年龄</th><th>级别（节）</th><th>每课时长</th><th>课程主题</th><th>核心目标</th></tr></thead><tbody><tr><td>Level 1</td><td>Pre-A1</td><td>4-6岁</td><td>1</td><td>8-10分钟</td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td></tr><tr><td>Level 2</td><td>A1</td><td>5-7岁</td><td>1</td><td>10-15分钟</td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td></tr><tr><td>Level 3</td><td>A1+</td><td>7-9岁</td><td>1</td><td>15-20分钟</td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td></tr><tr><td>Level 4</td><td>A2</td><td>9-10岁</td><td>1</td><td>15-20分钟</td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td></tr><tr><td>Level 5</td><td>A2+</td><td>11-12岁</td><td>1</td><td>20分钟左右</td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td></tr><tr><td>Level 6</td><td>B1</td><td>12-13岁</td><td>1</td><td>20分钟左右</td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td><td><div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+待补充</div></div></td></tr></tbody></table></div>
+<div class="pending-block"><span class="pending-tag">待补充</span><div class="pending-content">+体验课报告 <span class="pending-at">@姜双</span></div></div></div></article>
+<article class="l2-block module-card content-card" id="curriculum-3-3"><h3 class="l2-title">3.3 课程体系与对标</h3><div class="card-inner"><p>六大级别，一路通关。每个级别：144节课 / 12个单元 / 每单元12课 / 每单元包含2个Learning Cycle（学习循环）</p></div></article>
+<article class="l2-block module-card content-card card-stage-plan" id="curriculum-3-4"><h3 class="l2-title">3.4 三阶段能力培养计划</h3><div class="card-inner"><div class="stage-plan"><div class="stage-card stage-1"><div class="stage-card-head"><span class="stage-icon">🌱</span><span class="stage-num">阶段一</span></div><div class="stage-badge">L1-L2，基础词句</div><div class="stage-goal"><span class="stage-dot"></span>打基础</div><p class="stage-desc">培养英语兴趣，掌握基础日常词汇1000+词，能进行简单日常问答和自我介绍。孩子能认识字母、拼读简单单词，会说颜色、动物、家庭成员等核心话题。</p></div><div class="stage-card stage-2"><div class="stage-card-head"><span class="stage-icon">🏗️</span><span class="stage-num">阶段二</span></div><div class="stage-badge">L3-L4，段落表达</div><div class="stage-goal"><span class="stage-dot"></span>建体系</div><p class="stage-desc">掌握词汇3000+，能独立完成日常交流，读写简单短文。孩子能描述图片、讲述简单故事，适配国际学校入学考试要求。</p></div><div class="stage-card stage-3"><div class="stage-card-head"><span class="stage-icon">🚀</span><span class="stage-num">阶段三</span></div><div class="stage-badge">L5-L6，篇章阅读</div><div class="stage-goal"><span class="stage-dot"></span>达流利</div><p class="stage-desc">掌握词汇5000+，能流利进行学术话题交流，独立读写结构完整的文章，适配雅思/托福/剑桥少儿英语等国际考试需求。</p></div></div></div></article>
+<article class="l2-block module-card content-card card-levels" id="curriculum-3-5"><h3 class="l2-title">3.5 全级别课程设置</h3><div class="card-inner"><div class="table-scroll"><table class="data"><thead><tr><th>级别</th><th>核心定位</th><th>课型数</th><th>课型</th></tr></thead><tbody><tr><td>Level1</td><td>启蒙建基：从听懂、认词到读出短文本</td><td>6</td><td>词汇课、句型课、阅读课、字母课+HFW、HFW+ phonics reader、复习课</td></tr><tr><td>Level2</td><td>基础扩展：词句、拼读、HFW、语法并行</td><td>5</td><td>词汇+句型课、自然拼读、HFW、语法课、复习课</td></tr><tr><td>Level3</td><td>表达升级：词句听说成为主轴</td><td>4</td><td>词句听说课、阅读基础课（phonics+HFW)、语法课、复习课</td></tr><tr><td>Level4</td><td>阅读过渡：听说、篇章阅读与写作协同</td><td>6</td><td>词句听说课、阅读篇章课、阅读基础课、复习课、写作课、写作批改讲解+复习</td></tr><tr><td>Level5</td><td>综合运用：长语篇、阅读策略与写作表达</td><td>6</td><td>词句听说课、阅读课、语言筑基课（语法+自然拼读）、复习/评估课、写作课、写作批改讲解+复习</td></tr><tr><td>Level6</td><td>高阶迁移：策略性学习、独立表达与写作</td><td>6</td><td>词句听说课、阅读课、语言筑基课（语法+自然拼读）、复习/评估课、写作课、写作批改讲解+复习</td></tr></tbody></table></div>
+<div class="level-charts"><figure class="img-wrap"><img src="level-1-课型图.png" alt="Level 1 课型图" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><p class="img-fallback" style="display:none">图片需 Lark 登录访问</p></figure><figure class="img-wrap"><img src="level-2-课型图.png" alt="Level 2 课型图" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><p class="img-fallback" style="display:none">图片需 Lark 登录访问</p></figure><figure class="img-wrap"><img src="level-3-课型图.png" alt="Level 3 课型图" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><p class="img-fallback" style="display:none">图片需 Lark 登录访问</p></figure><figure class="img-wrap"><img src="level-4-课型图.png" alt="Level 4 课型图" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><p class="img-fallback" style="display:none">图片需 Lark 登录访问</p></figure><figure class="img-wrap"><img src="level-5-课型图.png" alt="Level 5 课型图" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><p class="img-fallback" style="display:none">图片需 Lark 登录访问</p></figure><figure class="img-wrap"><img src="level-6-课型图.png" alt="Level 6 课型图" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><p class="img-fallback" style="display:none">图片需 Lark 登录访问</p></figure></div></div></article>
+<article class="l2-block module-card content-card" id="curriculum-3-6"><h3 class="l2-title">3.6 本地化适配说明</h3><div class="card-inner"><ul class="bullet-list"><li>多语言交互：中文、英文、韩语、阿拉伯语等，无语言障碍</li><li>母语干扰点精准识别：针对不同国家学员的发音难点定制练习</li><li>文化适配内容：话题、故事场景考虑不同文化背景</li><li>适配全球主流课程体系：无论孩子在哪个国家上学、用什么教材，都能使用本产品补充训练</li></ul></div></article>
+<article class="l2-block module-card content-card" id="curriculum-3-7"><h3 class="l2-title">3.7 与1v1课程的关系 (bundle场景)</h3><div class="card-inner"><p><strong>对内：与1v1 MC大纲内容有90%重合，但DE进行了更细致的拆分和重组，去掉不合理或陈旧的部分，保留精华并进行优化，整体目标会更加的清晰和集中。*</strong></p>
+<div class="key-conclusion"><p>在与1v1课程绑定的场景下：Dino English建议作为<strong>1v1的伴学习系统</strong>，不仅限于预习或复习，而是1v1的巩固与补充，同时含有轻微内容拓展<strong>，</strong>搭配使用学习效果更好，是更加完整且夯实的学习闭环。</p></div>
+<aside class="doc-example doc-example--case" aria-label="例如"><span class="doc-example-label">例如</span><span class="doc-example-body">1v1用户的普遍场景：孩子听不懂没学透，使用DE作为补充巩固，更多场景的练习和运用，能够更好的吸收。同时内容也不完全相同，减少了重复的无趣感，会有一些小拓展。</span></aside>
+<ul class="bullet-list"><li>更丰富的关联性内容</li><li>更多的学习模块和练习场景</li><li>AI老师有记忆、自适用的巩固</li><li>课时搭配方式建议：<strong>以【周】维度绑定搭配</strong>，内容可匹配上。*（例如：1v1用户一周上两次，DE搭配对应级别对应周的内容2节）*</li></ul></div></article>
+<article class="l2-block module-card content-card" id="curriculum-3-8"><h3 class="l2-title">3.8 学习效果追踪</h3><div class="card-inner"><details class="drawer"><summary>1️⃣ 能力提升速度</summary><div class="drawer-body"><p>平均持续学习可实现每个CEFR等级之间的稳步晋升，听说能力提升速度比传统课程快约2倍。</p>
+<p>原因：AI高频互动 + 即时纠错 + 个性化重复练习，远超传统课堂的开口频率。</p></div></details>
+<details class="drawer"><summary>2️⃣ 学习追踪可视化</summary><div class="drawer-body"><ul class="bullet-list"><li>每课结束：课堂报告（词汇掌握、句型运用、发音评分）</li><li>每单元结束：单元测评 + 能力雷达图</li><li>每级别结束：CEFR等级确认 + 晋级建议</li></ul>
+<p>我们的AI系统能够识别14+种教学场景并作出专业响应——这不是固定脚本，而是真正的教学智能决策，挑战12年资深真人外教的课堂管理和教学调整能力。</p></div></details>
+<details class="drawer"><summary><strong>3️⃣ 错误信号识别与精准干预</strong></summary><div class="drawer-body"><p>孩子在练习过程中说错了一个词、发错了一个音、用错了一个句型——这些信息都会被AI实时捕捉并分类标记。</p>
+<div class="table-scroll"><table class="data"><thead><tr><th>错误类型</th><th>说明</th><th>AI的处理方式</th></tr></thead><tbody><tr><td>偶发性错误</td><td>孩子偶尔出现，下次就对了</td><td>轻度提示，不打断课堂节奏</td></tr><tr><td>系统性错误</td><td>同类错误反复出现，说明孩子有认知盲点</td><td>标记为重点弱项，安排针对性练习</td></tr></tbody></table></div>
+<div class="table-scroll"><table class="kv kv-scenario"><thead><tr><th>用户的真实场景</th><th>我们的解法</th></tr></thead><tbody><tr><td><strong>❝ 母语引发的发音混淆 ❞</strong><br></td><td><strong>全球错误演化图谱</strong><br>我们不只是记录[这个孩子]的错误，而是基于全球大量学习数据，建立了一套按母语、年龄、级别分类的[常见错误预测图谱]。<br><strong>AI能在孩子犯错之前，就预测到他最可能犯哪种错误，并提前在课程中植入防错训练。</strong><br>- 韩国孩子最容易混淆 p/f 发音，及在句尾省略辅音 → AI主动增加这些音素的专项训练，不等孩子错了再纠正<br>- 中国孩子容易混淆 boring / bored 这类形容词用法 → AI主动创造对比练习情境，让孩子在真实语境中区分</td></tr><tr><td><strong>❝ 孩子说错、读错、选错时 ❞</strong></td><td><strong>错误反馈方式：鼓励而不打击</strong><br>对于孩子的错误，AI老师不会说[Wrong!]，而是：<br>- 轻微错误：自然重复正确版本，不打断课堂节奏<br>*孩子说：&quot;He go to school.&quot;  →  AI说：&quot;Yes! He goes to school every day. Good try!&quot;*<br>- 发音错误：给出具体动作引导<br>*&quot;Try again — school — remember the L at the end, like this: sss-chool!&quot;*<br>- 系统性弱项：课后在学习报告中明确标出，同时推荐专项练习</td></tr><tr><td><strong>❝ 家长不知道孩子的现状与进展 ❞</strong></td><td><strong>家长课后分析报告</strong><br>每节课结束，家长可以看到：<br>- 本课出现的重点错误（按类型分类：发音 / 语法 / 词汇）<br>- 该错误是[首次出现]还是[重复出现]<br>- AI推荐的下步练习方向<br>- 孩子本课的发音评分、词汇掌握率、句型运用情况</td></tr></tbody></table></div></div></details></div></article></div>
+  </div>
+</section>
+<div class="section-divider"></div>
+<section class="doc-section" id="ip-world">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">06 · IP & World</span>
+      <h2 class="section-title">四、IP与世界观</h2>
+    </div>
+    <div class="l1-body"><article class="l2-block module-card content-card card-teachers" id="ip-world-4-1"><h3 class="l2-title">4.1 AI 老师-定制专属北美外教</h3><div class="card-inner"><div class="module-conclusion"><p>情感连接&amp;专属性&amp;个性化：让用户在课前就和AI老师建立初步情感连接，把&quot;点开一节课&quot;变成&quot;赴约专属老师的课&quot;，提升学习动力；</p><p>用户首次进入APP后，会先进入「选老师页面」，可自主选择心仪的AI外教老师，定制自己的<strong>专属北美AI老师</strong>。三位外教有自己的性格与特征，原型来源于<strong>迪士尼disney X 皮克斯pixar</strong>，最受孩子们喜爱的人物形象。</p></div>
+<div class="table-scroll"><table class="data teacher-table"><thead><tr><th>老师名称</th><th>形象</th><th>核心定位</th><th>老师特点</th><th>人物小传</th><th>交互体验</th></tr></thead><tbody><tr><td class="teacher-name-cell"><strong class="teacher-name">Kim</strong><span class="teacher-tag">默认首选</span></td><td><img class="cell-img teacher-img teacher-img-portrait" src="/teachers/Kim.png" alt="Kim AI 外教形象" loading="lazy"></td><td>Gentle · Reassuring<br>温柔陪伴型<br><br>安全感担当・耐心启蒙官<br>温柔耐心的治愈大姐姐，低压力、给足安全感<br></td><td><img class="cell-img teacher-img teacher-img-traits" src="/teachers/Kim____.png" alt="Kim 角色对标与特点" loading="lazy"></td><td><img class="cell-img teacher-img teacher-img-profile" src="/teachers/Kim__.png" alt="Kim 人物小传" loading="lazy"></td><td rowspan="3" class="teacher-interaction-cell">- 每个老师都有专属形象、性格标签、自我介绍语音<br><br>- 切换老师时自动播放对应老师的自我介绍，支持手动重播<br><br>- 记忆用户上次选择，非首次进入自动勾选上次选的老师</td></tr><tr><td class="teacher-name-cell"><strong class="teacher-name">Max</strong></td><td><img class="cell-img teacher-img teacher-img-portrait" src="/teachers/Max.png" alt="Max AI 外教形象" loading="lazy"></td><td>Adventurous · Energetic<br>活力冒险型<br><br>氛围燃动官・勇气激发者<br>把学习变探险的任务型伙伴，带孩子去「探索」英语</td><td><img class="cell-img teacher-img teacher-img-traits" src="/teachers/Max____.png" alt="Max 角色对标与特点" loading="lazy"></td><td><img class="cell-img teacher-img teacher-img-profile" src="/teachers/Max__.png" alt="Max 人物小传" loading="lazy"></td></tr><tr><td class="teacher-name-cell"><strong class="teacher-name">Leo</strong></td><td><img class="cell-img teacher-img teacher-img-portrait" src="/teachers/Leo.png" alt="Leo AI 外教形象" loading="lazy"></td><td>Playful · Cheerful<br><br>快乐氛围官・大哥哥玩伴<br>玩中学的同龄好朋友，主打开心与陪伴</td><td><img class="cell-img teacher-img teacher-img-traits" src="/teachers/Leo____.png" alt="Leo 角色对标与特点" loading="lazy"></td><td><img class="cell-img teacher-img teacher-img-profile" src="/teachers/Leo__.png" alt="Leo 人物小传" loading="lazy"></td></tr></tbody></table></div></div></article>
+<article class="l2-block module-card content-card card-dino" id="ip-world-4-2"><h3 class="l2-title">4.2 Dino家族-<strong>高智的情感伴学</strong></h3><div class="card-inner"><div class="dino-subsection"><h4 class="dino-subtitle">Dino家族世界观</h4><p>Dino家族包含Dino、Emma、Bob、Bruce、Hena五个成员，他们来自于Ora星球。Dino一家在宇宙间航行，他们发现一颗美丽的星球并着陆。但是它发现在<strong>这里语言不通，无法生活交流，也没有朋友。直到他们遇到了VIPKID，掌握了多种通行地球的语言(英语、汉语、德语....)</strong>，在学习中认识了很多朋友们，为此它爱上了地球，并长期定居了在这里，陪伴一代又代孩子长大。</p></div>
+<figure class="img-wrap dino-family-hero"><img src="/dino-family-intro.png" alt="Dino 家族故事与成员介绍" loading="lazy"></figure>
+<div class="dino-subsection"><h4 class="dino-subtitle">Dino核心定位</h4><p><strong>高智、善于运用技术，具有科技大脑和宇宙通行智慧创新力的学习陪伴者</strong>。</p></div>
+<div class="table-scroll"><table class="data dino-family-table"><thead><tr><th><strong>家族成员</strong></th><th>IP形象</th><th><strong>身份</strong></th><th><strong>角色分工</strong></th><th><strong>成员档案</strong></th></tr></thead><tbody><tr><td>Dino</td><td><img class="cell-img ip-thumb" src="/dino-family/dino.png" alt="Dino IP形象" loading="lazy"></td><td>主ip</td><td>主角，陪伴、互动、提问、完成任务、跟学员对话</td><td>- 年龄：9 岁<br>- MBTI：ENFP (探索者型)<br>- 出生地：Ora 星球性格：活泼开朗，乐于助人。同时会多国地球语言和外星语言，非常有语言天赋，有着过目不忘的记忆力。偶尔生气的时候，脊背会变颜色。<br>- 喜好：十分喜欢吃橙子，同时对橘子、柚子、柠檬等与橙子相似的水果也欲罢不能。<br>- 核心能力：其标志性的 “闪电尾巴” 能感应并收集知识能量，使他能够解答问题、引导探索</td></tr><tr><td>Emma</td><td><img class="cell-img ip-thumb" src="/dino-family/emma.png" alt="Emma IP形象" loading="lazy"></td><td>姐姐</td><td>逻辑、带队、记规则、纠正错误、耐心<br></td><td>- 年龄：11 岁<br>- MBTI：ENFP (探索者型)<br>- 出生地：Ora 星球性格：个性乖巧懂事，十分崇拜妈妈，跟妈妈一样爱美，喜欢和时尚有关的东西。头脑聪明，成绩优异。是与妈妈一样拥有蝴蝶背脊的粉色小恐龙。<br>- 喜好：有小洁癖，十分爱美，每天早上都要打扮得很漂亮才能够出门。<br>- 核心能力：编织记忆光谱。能将信息编织成有序的、可理解的 “记忆光谱”，让抽象知识变得具象、系统且充满情感连接。</td></tr><tr><td>Bob</td><td><img class="cell-img ip-thumb" src="/dino-family/bob.png" alt="Bob IP形象" loading="lazy"></td><td>弟弟</td><td>有个性、触发剧情、需要保护、制造小危机</td><td>- 年龄：2 岁<br>- MBTI：ENFP (探索者型)<br>- 出生地：Ora 星球性格：爱哭，是个十足的捣蛋鬼。特别依赖家人，只要抱抱就不会哭了。还不会说话，只会叫 “B-o-b”（自己的名字，也有让抱抱的意思）。<br>- 喜好：偶尔会拍手大笑，笑起来特别可爱。<br>- 核心能力：他能瞬间 “共鸣” 并模仿任何生物的基础行为或声音，并在模仿中激发出新的、有趣的创意点子，是家里的 “创意火花”。</td></tr><tr><td>Bruce</td><td><img class="cell-img ip-thumb" src="/dino-family/bruce.png" alt="Bruce IP形象" loading="lazy"></td><td>爸爸</td><td>技术大佬，憨憨的、喜欢知识输出、解谜、可以手搓各种装备，可以开飞船、会战斗 / 保护</td><td>- 年龄：36 岁<br>- MBTI：ENFP (探索者型)<br>- 出生地：Ora 星球性格：正直热情，有爱心，喜欢孩子，脾气好，从不生气。热爱美食，头脑聪明，对待科学十分严谨，专注工作，常常会忘记吃饭。<br>- 喜好：非常喜欢小孩子，最爱做的事就是给孩子们讲科幻故事。<br>- 核心能力：他厚重的背帆是连接 Ora 星球古老地脉智慧的天然接口。能读取星球的 “历史记忆库”，获取关于生态平衡、物理法则等底层、宏大的系统性知识，为全家的探索提供最深层的理论支持和方向指引。</td></tr><tr><td>Hena</td><td><img class="cell-img ip-thumb" src="/dino-family/hena.png" alt="Hena IP形象" loading="lazy"></td><td>妈妈</td><td>阅读、补给、治疗、教授、安抚、做饭</td><td>- 年龄：32 岁<br>- MBTI：INFJ<br>- 出生地：Ora 星球性格：温柔善良，对美妆、服饰十分有研究。生活中有一点洁癖，不仅将家里收拾的一尘不染，也经常督促家里人洗手。<br>- 喜好：擅长烹饪，喜欢发明创造美味的菜肴。<br>- 核心能力：她营造安全的心理环境，让智慧的探索建立在健康的情感基础之上，是家庭团队凝聚力的核心。</td></tr></tbody></table></div></div></article>
+<article class="l2-block module-card content-card" id="ip-world-4-3"><h3 class="l2-title">4.3 Mia、Tommy-<strong> 暂缓，待与</strong>@田园<strong>确认</strong></h3><div class="card-inner"><div class="module-conclusion"><p>Mia和Tommy是Dino来到美丽星球后，认识的新的人类朋友，陪伴Dino一家一起学习新的语言、克服新的困难、完成更有挑战的任务，一起成长。</p></div>
+<div class="table-scroll"><table class="data"><thead><tr><th>IP</th><th></th><th>核心定位</th><th>特点</th></tr></thead><tbody><tr><td>Mia <br></td><td></td><td>陪伴dino一家人一起探索、成长的伙伴，会是动画视频中核心的主角人物，牵引故事的发展。</td><td></td></tr><tr><td>Tommy</td><td></td><td></td><td></td></tr></tbody></table></div></div></article></div>
+  </div>
+</section>
+      </div>
+      </div>
+    </main>
+  </div>
+</div>
+
+<button type="button" class="fab fab-feedback btn-spring" data-open-feedback aria-label="Hi，我有建议">
+  <span class="fab-label">🙋Hi~我有建议</span>
+</button>
+
+<div class="modal-overlay" id="feedbackModal">
+  <div class="modal">
+    <div class="modal-head">
+      <h3>提交你的建议</h3>
+      <button type="button" class="modal-close" aria-label="关闭">×</button>
+    </div>
+    <form id="feedbackForm">
+      <div class="form-group">
+        <label for="feedbackName">姓名（可选）</label>
+        <input type="text" id="feedbackName" name="feedbackName" placeholder="怎么称呼你">
+      </div>
+      <div class="form-group">
+        <label for="feedbackSection">相关章节</label>
+        <select id="feedbackSection" name="feedbackSection">
+          <option value="通用">通用 / 整体</option>
+          <option value="产品核心定位">产品核心定位</option>
+          <option value="产品核心功能&亮点">产品核心功能&amp;亮点</option>
+          <option value="课程体系详解">课程体系详解</option>
+          <option value="IP与世界观">IP 与世界观</option>
+          <option value="其他">其他</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="feedbackText">建议内容 *</label>
+        <textarea id="feedbackText" name="feedbackText" placeholder="请描述你的建议、问题或补充内容…" required></textarea>
+      </div>
+      <div class="form-group">
+        <label>上传图片（可选，最多 5 张）</label>
+        <div class="upload-zone" id="uploadZone">
+          <p>拖拽图片到此处，或 <span>点击选择</span></p>
+        </div>
+        <input type="file" id="feedbackImages" accept="image/*" multiple hidden>
+        <div class="upload-preview" id="uploadPreview"></div>
+      </div>
+      <button type="submit" class="form-submit btn-spring">提交建议</button>
+      <p class="form-msg" id="feedbackMsg"></p>
+    </form>
+  </div>
+</div>
+
+<div id="imageLightbox" class="image-lightbox" role="dialog" aria-modal="true" aria-label="图片预览" hidden>
+  <button type="button" class="image-lightbox-backdrop" aria-label="关闭"></button>
+  <div class="image-lightbox-panel">
+    <button type="button" class="image-lightbox-close btn-spring" aria-label="关闭">×</button>
+    <img class="image-lightbox-img" src="" alt="">
+    <p class="image-lightbox-caption"></p>
+  </div>
+</div>
+
+<script src="/manual.js"></script>
+</body>
+</html>
